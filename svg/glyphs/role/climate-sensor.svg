@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Climate sensor">
+  <title>Climate sensor</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M10 14V5h4v9"/><path d="M8 14h8v7H8z"/><path d="M10.5 16h3v3h-3z" fill="currentColor" stroke="none"/><path d="M17 6h3M17 10h3"/>
+  </g>
+</svg>

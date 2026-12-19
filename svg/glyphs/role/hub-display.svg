@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Hub display">
+  <title>Hub display</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M2 7h20v10h-20z"/><path d="M5.5 11h5"/><path d="M5.5 14h8"/><path d="M16 10.5h3v3h-3z" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

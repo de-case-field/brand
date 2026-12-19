@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="RF receiver">
+  <title>RF receiver</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M12 21V12"/><path d="M8 21h8"/><path d="M10.5 8h3v3h-3z" fill="currentColor" stroke="none"/><path d="M6.5 5.5a8 8 0 0 0 0 7"/><path d="M17.5 5.5a8 8 0 0 1 0 7"/>
+  </g>
+</svg>

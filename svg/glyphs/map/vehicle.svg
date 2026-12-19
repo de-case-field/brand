@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Vehicle">
+  <title>Vehicle</title>
+  <g fill="#fff" fill-rule="evenodd" clip-rule="evenodd">
+    <path d="M11 3H21L23 9V27L21 29H11L9 27V9ZM11.5 10V14H20.5V10ZM11.5 22V25H20.5V22Z"/>
+  </g>
+</svg>
