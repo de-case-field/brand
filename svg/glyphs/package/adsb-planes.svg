@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="ADS-B planes">
+  <title>ADS-B planes</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M12 2L13.5 5V10L22 15V17L13.5 14.5V19L16 21V22L12 21.3L8 22V21L10.5 19V14.5L2 17V15L10.5 10V5Z"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Camera">
+  <title>Camera</title>
+  <g fill="#fff" fill-rule="evenodd" clip-rule="evenodd">
+    <path d="M4 9H10L12 6H20L22 9H28V26H4Z"/><path d="M10 17a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z"/><path d="M13.4 17a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0 -5.2 0Z"/>
+  </g>
+</svg>

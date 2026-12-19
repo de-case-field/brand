@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Network health">
+  <title>Network health</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M2 12h4l2-6 4 12 2-6h4"/><path d="M19.5 10.5h3v3h-3z" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="RF signal">
+  <title>RF signal</title>
+  <g fill="#fff">
+    <g fill="none" stroke="#fff" stroke-width="2.5"><path d="M10 10a8.5 8.5 0 0 0 0 12"/><path d="M5 6a15.5 15.5 0 0 0 0 20"/><path d="M22 10a8.5 8.5 0 0 1 0 12"/><path d="M27 6a15.5 15.5 0 0 1 0 20"/></g><path d="M13.5 13.5h5v5h-5z"/>
+  </g>
+</svg>

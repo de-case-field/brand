@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Drone">
+  <title>Drone</title>
+  <g fill="#fff">
+    <path d="M12 11 L20 11 L21 12 L21 20 L20 21 L12 21 L11 20 L11 12 Z"/><rect x="4" y="15" width="24" height="2" transform="rotate(45 16 16)"/><rect x="4" y="15" width="24" height="2" transform="rotate(-45 16 16)"/><path d="M2.5 2.5h7v7h-7z"/><path d="M22.5 2.5h7v7h-7z"/><path d="M2.5 22.5h7v7h-7z"/><path d="M22.5 22.5h7v7h-7z"/><path d="M16 5.5L19 9H13Z"/>
+  </g>
+</svg>

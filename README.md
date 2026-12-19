@@ -6,9 +6,9 @@
 
 ## Live guidelines
 
-After GitHub Pages is enabled on this folder / the `decase-brand` repo:
+After GitHub Pages is enabled on this folder / the `brand` repo:
 
-**https://de-case-field.github.io/decase-brand/**
+**https://de-case-field.github.io/brand/**
 
 Open `index.html` locally in a browser for the same kit offline.
 
@@ -60,12 +60,12 @@ Wordmark SVGs use live text as a proxy; outline before production print.
 
 From org `de-case-field`, either:
 
-1. Dedicated public repo `decase-brand` with this `brand/` content at root, Pages from `/` (main), or
+1. Dedicated public repo `brand` with this `brand/` content at root, Pages from `/` (main), or
 2. Pages on the Field monorepo serving `/brand`.
 
 ```bash
 # Example: push brand kit as its own public Pages repo
-gh repo create de-case-field/decase-brand --public --description "de-Case brand identity guidelines" --source=. --remote=brand-origin
+gh repo create de-case-field/brand --public --description "de-Case brand identity guidelines" --source=. --remote=brand-origin
 ```
 
 See also: [LADS TV brand kit](https://ladstv.github.io/ladstv-brand/) (structural reference).

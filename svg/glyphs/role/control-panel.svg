@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Control panel">
+  <title>Control panel</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M3 5h18v14h-18z"/><circle cx="8.5" cy="12" r="2.5"/><path d="M14.5 10.5h3v3h-3z" fill="currentColor" stroke="none"/><path d="M13 16h6"/>
+  </g>
+</svg>

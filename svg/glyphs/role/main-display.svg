@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Main display">
+  <title>Main display</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M3 4h18v12h-18z"/><path d="M12 16v4M8 20h8"/><path d="M10.5 8h3v3h-3z" fill="currentColor" stroke="none"/>
+  </g>
+</svg>

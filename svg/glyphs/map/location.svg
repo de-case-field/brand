@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Location">
+  <title>Location</title>
+  <g fill="#fff" fill-rule="evenodd" clip-rule="evenodd">
+    <path d="M16 3L24 11V14L16 29L8 14V11ZM13 10V16H19V10Z"/>
+  </g>
+</svg>

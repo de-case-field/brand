@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Connectivity journal">
+  <title>Connectivity journal</title>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M5 3h14v18h-14z"/><path d="M9 3v18"/><path d="M12.5 8h3v3h-3z" fill="currentColor" stroke="none"/><path d="M12.5 14h3M12.5 17h3"/>
+  </g>
+</svg>
